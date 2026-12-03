@@ -1,0 +1,23 @@
+Use strong action verbs at the start of each bullet, such as Built, Automated, Deployed, Reduced, or Designed, instead of phrases like "Responsible for".
+
+Quantify impact with real numbers wherever possible, such as percentage improvements, users served, time saved, or cost reduced. Never invent metrics.
+
+Mirror the exact keywords from the job description, such as tool and technology names, because ATS systems rank resumes by keyword matches.
+
+List technical skills in a dedicated Skills section grouped by category, for example Languages, Cloud, DevOps Tools, and Databases.
+
+Avoid tables, text boxes, columns, headers, footers, and images in the resume, because many ATS parsers cannot read them correctly.
+
+Use standard section headings such as Summary, Skills, Experience, Projects, and Education so the ATS can classify content correctly.
+
+Include a Projects section with the tech stack, what you built, and the outcome. Link to the GitHub repository when possible.
+
+For DevOps roles, highlight CI/CD pipelines, containerization with Docker and Kubernetes, infrastructure as code with Terraform, cloud platforms such as AWS, monitoring, and Linux scripting.
+
+Keep the resume to one page for under 5 years of experience, and use a simple readable font such as Calibri or Arial.
+
+Tailor the summary and top skills for each job description instead of sending one generic resume to every application.
+
+Spell out acronyms at least once, for example Continuous Integration and Continuous Deployment (CI/CD), so both ATS and humans can match them.
+
+Save and submit the resume as a text-based PDF or DOCX, not a scanned image.

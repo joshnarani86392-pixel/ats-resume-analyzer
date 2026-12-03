@@ -1,0 +1,8 @@
+@'
+venv/
+.git/
+.env
+__pycache__/
+test_parse.py
+*.pdf
+'@ | Set-Content .dockerignore
